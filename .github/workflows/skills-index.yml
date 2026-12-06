@@ -1,0 +1,60 @@
+# Builds skills/_index.json (schema version 1) from the front matter of
+# skills/*.md and commits it to the default branch.
+# Pushes made with GITHUB_TOKEN do not trigger other workflows, so this never
+# loops and does not re-trigger secret-scan (the index only repeats front matter
+# that was already scanned).
+name: skills-index
+
+on:
+  push:
+    paths:
+      - "skills/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: skills-index
+  cancel-in-progress: false
+
+jobs:
+  build:
+    # Only on the repository's default branch, whatever it is called.
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Validate skills and build the index
+        run: node .github/scripts/build-skills-index.mjs
+
+      - name: Commit and push (rebuilds on the latest branch and retries up to 3 times)
+        env:
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin "$BRANCH"
+            git reset --hard "origin/$BRANCH"
+            node .github/scripts/build-skills-index.mjs
+            git add skills/_index.json
+            if git diff --cached --quiet; then
+              echo "Index already up to date."
+              exit 0
+            fi
+            git commit -m "skills: update _index.json"
+            if git push origin "HEAD:$BRANCH"; then
+              exit 0
+            fi
+            echo "Push rejected (another push landed first); retrying ($attempt/3)."
+            sleep $((attempt * 5))
+          done
+          echo "Could not push skills/_index.json after 3 attempts." >&2
+          exit 1

@@ -1,0 +1,15 @@
+# Obsidian local state
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local secrets, never commit
+.env
+.env.*
+
+# Node (skills-index script has no dependencies; nothing to install)
+node_modules/

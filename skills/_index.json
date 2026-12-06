@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-06T18:16:24.897Z",
+  "skills": [
+    {
+      "name": "example-email-reply",
+      "description": "Example skill. Use when I ask you to draft a reply to an email; matches my tone and keeps it short.",
+      "path": "skills/example-email-reply.md"
+    },
+    {
+      "name": "example-weekly-review",
+      "description": "Example skill. Use when I ask for my weekly review; produces a one-page summary of the week.",
+      "path": "skills/example-weekly-review.md"
+    }
+  ]
+}
