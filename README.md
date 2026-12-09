@@ -1,10 +1,10 @@
-# <project-name> vault template
+# one-vault-mcp vault template
 
-A starting vault for [<project-name>](https://github.com/<owner>/<project-name>): one memory for every AI.
+A starting vault for [one-vault-mcp](https://github.com/<owner>/one-vault-mcp): one memory for every AI.
 
 **Use this template → Create a new repository → choose Private.** Never make your vault public.
 
-> **Before you connect any AI:** turn on secret scanning. GitHub doesn't scan private repos for leaked keys on the Free plan. Run `pre-commit install` and `gitleaks git -v --redact`. Five minutes: [Protect your secrets](https://github.com/<owner>/<project-name>/blob/main/docs/vault-guide.md#protect-your-secrets).
+> **Before you connect any AI:** turn on secret scanning. GitHub doesn't scan private repos for leaked keys on the Free plan. Run `pre-commit install` and `gitleaks git -v --redact`. Five minutes: [Protect your secrets](https://github.com/<owner>/one-vault-mcp/blob/main/docs/vault-guide.md#protect-your-secrets).
 
 ## First steps
 
@@ -16,7 +16,7 @@ A starting vault for [<project-name>](https://github.com/<owner>/<project-name>)
 
 Never paste a token or key into an AI chat.
 
-Full guide: [docs/vault-guide.md](https://github.com/<owner>/<project-name>/blob/main/docs/vault-guide.md).
+Full guide: [docs/vault-guide.md](https://github.com/<owner>/one-vault-mcp/blob/main/docs/vault-guide.md).
 
 | Folder | What it's for |
 |---|---|
