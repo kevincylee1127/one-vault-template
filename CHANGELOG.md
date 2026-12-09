@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- README: note for maintainers and forks to tick **Settings → General → Template repository** so "Use this template" appears; first steps follow the setup order tested live on 2026-12-09 (both OAuth callback URLs, every setting before `/admin`); test through the server's tools only, not local files. Links point to `<owner>/one-vault-mcp` consistently.
 - README: new "First steps" section pointing to the main project's AI-assisted setup guide (`docs/ai-assisted-setup.md`).
 
 ## 0.1.0 (2026-12-06, not yet released)
