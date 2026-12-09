@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- README: new "First steps" section pointing to the main project's AI-assisted setup guide (`docs/ai-assisted-setup.md`).
+
 ## 0.1.0 (2026-12-06, not yet released)
 
 - Example skills, an example note, `inbox/` and `private/` READMEs.

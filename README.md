@@ -6,6 +6,16 @@ A starting vault for [<project-name>](https://github.com/<owner>/<project-name>)
 
 > **Before you connect any AI:** turn on secret scanning. GitHub doesn't scan private repos for leaked keys on the Free plan. Run `pre-commit install` and `gitleaks git -v --redact`. Five minutes: [Protect your secrets](https://github.com/<owner>/<project-name>/blob/main/docs/vault-guide.md#protect-your-secrets).
 
+## First steps
+
+1. Create your vault from this template, as **Private**.
+2. Turn on secret scanning (see the box above).
+3. Set up the server and connect your AI. New to this? Follow the step-by-step guide you can do with an AI assistant such as Claude Code or ChatGPT: [ai-assisted-setup.md](https://github.com/<your-github-user>/one-vault-mcp/blob/main/docs/ai-assisted-setup.md) in `<your-github-user>/one-vault-mcp`.
+4. Test it: ask your AI to search your vault for `fake`. It should find `notes/example-note.md`.
+5. Replace the fake examples with your own notes and skills.
+
+Never paste a token or key into an AI chat.
+
 Full guide: [docs/vault-guide.md](https://github.com/<owner>/<project-name>/blob/main/docs/vault-guide.md).
 
 | Folder | What it's for |
