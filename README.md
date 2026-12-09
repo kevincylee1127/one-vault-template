@@ -1,24 +1,24 @@
 # one-vault-mcp vault template
 
-A starting vault for [one-vault-mcp](https://github.com/<owner>/one-vault-mcp): one memory for every AI.
+A starting vault for [one-vault-mcp](https://github.com/kevincylee1127/one-vault-mcp): one memory for every AI.
 
 **Use this template → Create a new repository → choose Private.** Never make your vault public.
 
 > **No "Use this template" button?** The button only appears when this repo is marked as a template. If you maintain this template or a fork of it: **Settings → General →** tick **Template repository**.
 
-> **Before you connect any AI:** turn on secret scanning. GitHub doesn't scan private repos for leaked keys on the Free plan. Run `pre-commit install` and `gitleaks git -v --redact`. Five minutes: [Protect your secrets](https://github.com/<owner>/one-vault-mcp/blob/main/docs/vault-guide.md#protect-your-secrets).
+> **Before you connect any AI:** turn on secret scanning. GitHub doesn't scan private repos for leaked keys on the Free plan. Run `pre-commit install` and `gitleaks git -v --redact`. Five minutes: [Protect your secrets](https://github.com/kevincylee1127/one-vault-mcp/blob/main/docs/vault-guide.md#protect-your-secrets).
 
 ## First steps
 
 1. Create your vault from this template, as **Private**.
 2. Turn on secret scanning (see the box above).
-3. Set up the server: [setup.md](https://github.com/<owner>/one-vault-mcp/blob/main/docs/setup.md). New to this? Follow the step-by-step guide you can do with an AI assistant such as Claude Code or ChatGPT: [ai-assisted-setup.md](https://github.com/<owner>/one-vault-mcp/blob/main/docs/ai-assisted-setup.md). In short: deploy the Worker, find your numeric GitHub user ID, create the OAuth App (callback URLs `/callback` **and** `/admin/callback`), create a read-only token for this repo, set every setting, then connect Claude Code.
+3. Set up the server: [setup.md](https://github.com/kevincylee1127/one-vault-mcp/blob/main/docs/setup.md). New to this? Follow the step-by-step guide you can do with an AI assistant such as Claude Code or ChatGPT: [ai-assisted-setup.md](https://github.com/kevincylee1127/one-vault-mcp/blob/main/docs/ai-assisted-setup.md). In short: deploy the Worker, find your numeric GitHub user ID, create the OAuth App (callback URLs `/callback` **and** `/admin/callback`), create a read-only token for this repo, set every setting, then connect Claude Code.
 4. Test it through the server (tell your AI to use only the vault tools, not local files): `list_skills` shows the 2 example skills; searching for `fake` finds `notes/example-note.md`; reading `private/README.md` is refused.
 5. Replace the fake examples with your own notes and skills.
 
 Never paste a token or key into an AI chat.
 
-Full guide: [docs/vault-guide.md](https://github.com/<owner>/one-vault-mcp/blob/main/docs/vault-guide.md).
+Full guide: [docs/vault-guide.md](https://github.com/kevincylee1127/one-vault-mcp/blob/main/docs/vault-guide.md).
 
 | Folder | What it's for |
 |---|---|
