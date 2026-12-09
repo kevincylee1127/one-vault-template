@@ -39,3 +39,7 @@ Also included:
 | `.github/scripts/` | The index builder (no dependencies) and its tests (`node --test .github/scripts/build-skills-index.test.mjs`) |
 
 Every `.md` file directly in `skills/` is a skill and needs front matter with `name` (same as the file name) and a one-line `description`.
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 Kevin Lee. Your own notes in a vault made from this template are yours; the license covers only the template files.
